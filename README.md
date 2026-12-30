@@ -7,18 +7,7 @@ A collection of Python programming exercises focused on creating, accessing, mod
 The scripts in this repository are organized into progressive exercises covering foundational and intermediate array operations:
 
 ### Part 1: Foundational Array Operations
-* `OLA-6_Bolante_Arrays1.py` – Introduction to array initialization, indexing, and basic element retrieval.
-* `PY_OLA-6B_Bolante_Arrays1.py` – Iterating through arrays and performing basic element updates.
-* `PY_OLA-6C_Bolante_Arrays1.py` – Appending, inserting, and removing elements dynamically.
-* `PY_OLA-6D_Bolante_Arrays1.py` – Filtering and searching for specific values within an array.
-* `PY_OLA-6E_Bolante_Arrays1.py` – Aggregating data and performing basic calculations across array elements.
-
 ### Part 2: Applied Array Manipulation
-* `PY_OLA-7A_Bolante_Arrays2.py` – Working with multi-step array transformations and conditional logic.
-* `PY_OLA-7B_Bolante_Arrays2.py` – Sorting, reversing, and structuring sequential data.
-* `PY_OLA-7C_BolanteArrays2.py` – Handling user input to populate and process arrays dynamically.
-* `PY_OLA-7D_BolanteArrays2` – Combining multiple array operations to solve structured logic problems. *(Note: Add `.py` extension if running directly via terminal)*
-* `PY_OLA-7D_BolanteArrays3.py` – Extended problem-solving and data validation using Python arrays.
 
 ## Key Skills Demonstrated
 * **Data Structure Management:** Initializing, indexing, slicing, and modifying one-dimensional arrays and Python lists.
